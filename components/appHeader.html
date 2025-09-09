@@ -1,0 +1,260 @@
+<div class="header-content">
+    <div class="component-details">
+        <div id="pageIconWrapper" class="component-icon">
+            <div id="pageIcon"></div>
+        </div>
+        <div class="component-name">
+            <div id="pageTitleWrapper">
+                <h1 id="pageTitle"></h1>
+            </div>
+            <span id="pageQuoteWrapper"><span id="pageQuote"></span></span>
+        </div>
+        <div class="filter-box d-none" id="filterBox">
+            <button class="filterbutton">
+                <span class="me-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <g class="filter-outline">
+                            <path fill="currentColor" fill-rule="evenodd"
+                                d="M3 7a1 1 0 0 1 1-1h16a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1m2 4.5a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1M8 16a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1"
+                                class="Vector 38 (Stroke)" clip-rule="evenodd"></path>
+                        </g>
+                    </svg>
+                </span>
+                Filter
+            </button>
+        </div>
+        <div class="filter-box d-none" id="searchBox">
+            <button class="filterbutton">
+                <span class="me-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5l-1.5 1.5l-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16A6.5 6.5 0 0 1 3 9.5A6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14S14 12 14 9.5S12 5 9.5 5">
+                        </path>
+                    </svg>
+                </span>
+                Searches
+            </button>
+        </div>
+        <div class="filter-box d-none" id="groupBy">
+            <button class="filterbutton">
+                <span class="me-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+                        <path fill="currentColor"
+                            d="M230.91 172a8 8 0 0 1-2.91 10.91l-96 56a8 8 0 0 1-8.06 0l-96-56A8 8 0 0 1 36 169.09l92 53.65l92-53.65a8 8 0 0 1 10.91 2.91M220 121.09l-92 53.65l-92-53.65a8 8 0 0 0-8 13.82l96 56a8 8 0 0 0 8.06 0l96-56a8 8 0 1 0-8.06-13.82M24 80a8 8 0 0 1 4-6.91l96-56a8 8 0 0 1 8.06 0l96 56a8 8 0 0 1 0 13.82l-96 56a8 8 0 0 1-8.06 0l-96-56A8 8 0 0 1 24 80m23.88 0L128 126.74L208.12 80L128 33.26Z" />
+                    </svg>
+                </span>
+                Group by
+            </button>
+        </div>
+        <div class="filter-box d-none" id="bulkEdit">
+            <button class="filterbutton">
+                <span class="me-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <g fill="currentColor">
+                            <path
+                                d="M21.731 2.269a2.625 2.625 0 0 0-3.712 0l-1.157 1.157l3.712 3.712l1.157-1.157a2.625 2.625 0 0 0 0-3.712m-2.218 5.93l-3.712-3.712l-8.4 8.4a5.25 5.25 0 0 0-1.32 2.214l-.8 2.685a.75.75 0 0 0 .933.933l2.685-.8a5.25 5.25 0 0 0 2.214-1.32z" />
+                            <path
+                                d="M5.25 5.25a3 3 0 0 0-3 3v10.5a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3V13.5a.75.75 0 0 0-1.5 0v5.25a1.5 1.5 0 0 1-1.5 1.5H5.25a1.5 1.5 0 0 1-1.5-1.5V8.25a1.5 1.5 0 0 1 1.5-1.5h5.25a.75.75 0 0 0 0-1.5z" />
+                        </g>
+                    </svg>
+                </span>
+                Bulk Edit
+            </button>
+        </div>
+        <div class="choose-project d-none" id="noChooseProject" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <div class="title">
+                <p>No Report Selected</p>
+                <small>Choose Report</small>
+            </div>
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                    <path fill="currentColor" fill-rule="non-zero"
+                        d="M13.069 5.157L8.384 9.768a.546.546 0 0 1-.768 0L2.93 5.158a.55.55 0 0 0-.771 0a.53.53 0 0 0 0 .759l4.684 4.61a1.65 1.65 0 0 0 2.312 0l4.684-4.61a.53.53 0 0 0 0-.76a.55.55 0 0 0-.771 0" />
+                </svg>
+            </span>
+        </div>
+        <ul class="dropdown-menu customize-btn-menu" style="width: 300px;">
+            <div class="dropdonw-header">
+                Choose Report
+                <button type="button" class="close-offcanvas" data-bs-dismiss="offcanvas" aria-label="Close">
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                            <path fill="currentColor" fill-rule="evenodd"
+                                d="M4.28 3.22a.75.75 0 0 0-1.06 1.06L6.94 8l-3.72 3.72a.75.75 0 1 0 1.06 1.06L8 9.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L9.06 8l3.72-3.72a.75.75 0 0 0-1.06-1.06L8 6.94z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+            </div>
+            <li class="dropdown-item">
+                <div class="search-box">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search"
+                            aria-label="Search" aria-describedby="searchIcon">
+                        <span class="input-group-text" id="searchIcon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5l-1.5 1.5l-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16A6.5 6.5 0 0 1 3 9.5A6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14S14 12 14 9.5S12 5 9.5 5">
+                                </path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </li>
+            <div class="dropdown-divider"></div>
+            <li class="dropdown-item">
+                <small>No results found.</small>
+            </li>
+        </ul>
+    </div>
+
+    <div class="button-box-group">
+        <div class="dropdown d-none" id="customizeDropdown">
+            <button class="customize-btn" type="button" data-bs-toggle="dropdown">
+                <span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="m13.314 7.565l-.136.126l-10.48 10.488a2.27 2.27 0 0 0 3.211 3.208L16.388 10.9a2.25 2.25 0 0 0-.001-3.182l-.157-.146a2.25 2.25 0 0 0-2.916-.007m-.848 2.961l1.088 1.088l-8.706 8.713a.77.77 0 1 1-1.089-1.088zm4.386 4.48L16.75 15a.75.75 0 0 0-.743.648L16 15.75v.75h-.75a.75.75 0 0 0-.743.648l-.007.102c0 .38.282.694.648.743l.102.007H16v.75c0 .38.282.694.648.743l.102.007a.75.75 0 0 0 .743-.648l.007-.102V18h.75a.75.75 0 0 0 .743-.648L19 17.25a.75.75 0 0 0-.648-.743l-.102-.007h-.75v-.75a.75.75 0 0 0-.648-.743L16.75 15zm-1.553-6.254l.027.027a.75.75 0 0 1 0 1.061l-.711.713l-1.089-1.089l.73-.73a.75.75 0 0 1 1.043.018M6.852 5.007L6.75 5a.75.75 0 0 0-.743.648L6 5.75v.75h-.75a.75.75 0 0 0-.743.648L4.5 7.25c0 .38.282.693.648.743L5.25 8H6v.75c0 .38.282.693.648.743l.102.007a.75.75 0 0 0 .743-.648L7.5 8.75V8h.75a.75.75 0 0 0 .743-.648L9 7.25a.75.75 0 0 0-.648-.743L8.25 6.5H7.5v-.75a.75.75 0 0 0-.648-.743L6.75 5zm12-2L18.75 3a.75.75 0 0 0-.743.648L18 3.75v.75h-.75a.75.75 0 0 0-.743.648l-.007.102c0 .38.282.693.648.743L17.25 6H18v.75c0 .38.282.693.648.743l.102.007a.75.75 0 0 0 .743-.648l.007-.102V6h.75a.75.75 0 0 0 .743-.648L21 5.25a.75.75 0 0 0-.648-.743L20.25 4.5h-.75v-.75a.75.75 0 0 0-.648-.743L18.75 3z" />
+                    </svg>
+                </span>
+                Customize
+            </button>
+            <ul class="dropdown-menu customize-btn-menu">
+                <div class="dropdonw-header">
+                    Customize Home Page
+                    <button type="button" class="close-offcanvas" data-bs-dismiss="offcanvas" aria-label="Close">
+                        <span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                                <path fill="currentColor" fill-rule="evenodd"
+                                    d="M4.28 3.22a.75.75 0 0 0-1.06 1.06L6.94 8l-3.72 3.72a.75.75 0 1 0 1.06 1.06L8 9.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L9.06 8l3.72-3.72a.75.75 0 0 0-1.06-1.06L8 6.94z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+                <li>
+                    <div class="dropdown-item">
+                        <div class="form-check form-switch">
+                            <label class="form-check-label" for="showGreetingsProjects">Show greetings & quotes</label>
+                            <input class="form-check-input" type="checkbox" role="switch" id="showGreetingsProjects"
+                                checked />
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="dropdown-item">
+                        <div class="form-check form-switch">
+                            <label class="form-check-label" for="ShowGroupsProjects">Show groups and projects</label>
+                            <input class="form-check-input" type="checkbox" role="switch" id="ShowGroupsProjects" />
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="dropdown-item">
+                        <div class="form-check form-switch">
+                            <label class="form-check-label">Work items</label>
+                        </div>
+                        <ul>
+                            <li>
+                                <div class="form-check form-switch">
+                                    <label class="form-check-label" for="combineCurrent">Combine current, upcoming and
+                                        unassigned tasks</label>
+                                    <input class="form-check-input" type="checkbox" role="switch" id="combineCurrent"
+                                        checked />
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check form-switch">
+                                    <label class="form-check-label" for="showItemsProgress">Show items in progress on
+                                        top</label>
+                                    <input class="form-check-input" type="checkbox" role="switch"
+                                        id="showItemsProgress" />
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check form-switch">
+                                    <label class="form-check-label" for="showUnassignedItems">Show unassigned
+                                        items</label>
+                                    <input class="form-check-input" type="checkbox" role="switch"
+                                        id="showUnassignedItems" />
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check form-switch">
+                                    <label class="form-check-label" for="ignoreStartDates">Ignore start dates when
+                                        sorting</label>
+                                    <input class="form-check-input" type="checkbox" role="switch"
+                                        id="ignoreStartDates" />
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check form-switch">
+                                    <label class="form-check-label" for="ignoreItemsOlder">Ignore items older than 1
+                                        year</label>
+                                    <input class="form-check-input" type="checkbox" role="switch"
+                                        id="ignoreItemsOlder" />
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <div class="dropdown-item">
+                        <div class="form-check form-switch">
+                            <label class="form-check-label" for="hideImportantUpdates">Hide Important Updates</label>
+                            <input class="form-check-input" type="checkbox" role="switch" id="hideImportantUpdates" />
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="dropdown-item">
+                        <div class="form-check form-switch">
+                            <label class="form-check-label" for="placeAgendaLeft">Place Agenda Left</label>
+                            <input class="form-check-input" type="checkbox" role="switch" id="placeAgendaLeft" />
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="dropdown-item">
+                        <div class="form-check form-switch">
+                            <label class="form-check-label" for="switchClassicLayout">Switch to the Classic
+                                Layout</label>
+                            <input class="form-check-input" type="checkbox" role="switch" id="switchClassicLayout" />
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <button class="manage-btn d-none" id="manageSystemBtn">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path fill="currentColor" fill-rule="evenodd"
+                        d="M12.563 3.2h-1.126l-.645 2.578l-.647.2a6.3 6.3 0 0 0-1.091.452l-.599.317l-2.28-1.368l-.796.797l1.368 2.28l-.317.598a6.3 6.3 0 0 0-.453 1.091l-.199.647l-2.578.645v1.126l2.578.645l.2.647q.173.568.452 1.091l.317.599l-1.368 2.28l.797.796l2.28-1.368l.598.317q.523.278 1.091.453l.647.199l.645 2.578h1.126l.645-2.578l.647-.2a6.3 6.3 0 0 0 1.091-.452l.599-.317l2.28 1.368l.796-.797l-1.368-2.28l.317-.598q.278-.523.453-1.091l.199-.647l2.578-.645v-1.126l-2.578-.645l-.2-.647a6.3 6.3 0 0 0-.452-1.091l-.317-.599l1.368-2.28l-.797-.796l-2.28 1.368l-.598-.317a6.3 6.3 0 0 0-1.091-.453l-.647-.199zm2.945 2.17l1.833-1.1a1 1 0 0 1 1.221.15l1.018 1.018a1 1 0 0 1 .15 1.221l-1.1 1.833q.33.62.54 1.3l2.073.519a1 1 0 0 1 .757.97v1.438a1 1 0 0 1-.757.97l-2.073.519q-.21.68-.54 1.3l1.1 1.833a1 1 0 0 1-.15 1.221l-1.018 1.018a1 1 0 0 1-1.221.15l-1.833-1.1q-.62.33-1.3.54l-.519 2.073a1 1 0 0 1-.97.757h-1.438a1 1 0 0 1-.97-.757l-.519-2.073a7.5 7.5 0 0 1-1.3-.54l-1.833 1.1a1 1 0 0 1-1.221-.15L4.42 18.562a1 1 0 0 1-.15-1.221l1.1-1.833a7.5 7.5 0 0 1-.54-1.3l-2.073-.519A1 1 0 0 1 2 12.72v-1.438a1 1 0 0 1 .757-.97l2.073-.519q.21-.68.54-1.3L4.27 6.66a1 1 0 0 1 .15-1.221L5.438 4.42a1 1 0 0 1 1.221-.15l1.833 1.1q.62-.33 1.3-.54l.519-2.073A1 1 0 0 1 11.28 2h1.438a1 1 0 0 1 .97.757l.519 2.073q.68.21 1.3.54zM12 14.8a2.8 2.8 0 1 0 0-5.6a2.8 2.8 0 0 0 0 5.6m0 1.2a4 4 0 1 1 0-8a4 4 0 0 1 0 8" />
+                </svg>
+            </span>
+            Manage System
+        </button>
+
+        <button class="add-btn d-none" id="addProjectBtn">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path fill="currentColor"
+                        d="M18 12.998h-5v5a1 1 0 0 1-2 0v-5H6a1 1 0 0 1 0-2h5v-5a1 1 0 0 1 2 0v5h5a1 1 0 0 1 0 2" />
+                </svg>
+            </span>
+
+        </button>
+
+        <div class="filter-box d-none" id="settingsBtn">
+            <button class="filterbutton">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path fill="currentColor" fill-rule="evenodd"
+                        d="M12.563 3.2h-1.126l-.645 2.578l-.647.2a6.3 6.3 0 0 0-1.091.452l-.599.317l-2.28-1.368l-.796.797l1.368 2.28l-.317.598a6.3 6.3 0 0 0-.453 1.091l-.199.647l-2.578.645v1.126l2.578.645l.2.647q.173.568.452 1.091l.317.599l-1.368 2.28l.797.796l2.28-1.368l.598.317q.523.278 1.091.453l.647.199l.645 2.578h1.126l.645-2.578l.647-.2a6.3 6.3 0 0 0 1.091-.452l.599-.317l2.28 1.368l.796-.797l-1.368-2.28l.317-.598q.278-.523.453-1.091l.199-.647l2.578-.645v-1.126l-2.578-.645l-.2-.647a6.3 6.3 0 0 0-.452-1.091l-.317-.599l1.368-2.28l-.797-.796l-2.28 1.368l-.598-.317a6.3 6.3 0 0 0-1.091-.453l-.647-.199zm2.945 2.17l1.833-1.1a1 1 0 0 1 1.221.15l1.018 1.018a1 1 0 0 1 .15 1.221l-1.1 1.833q.33.62.54 1.3l2.073.519a1 1 0 0 1 .757.97v1.438a1 1 0 0 1-.757.97l-2.073.519q-.21.68-.54 1.3l1.1 1.833a1 1 0 0 1-.15 1.221l-1.018 1.018a1 1 0 0 1-1.221.15l-1.833-1.1q-.62.33-1.3.54l-.519 2.073a1 1 0 0 1-.97.757h-1.438a1 1 0 0 1-.97-.757l-.519-2.073a7.5 7.5 0 0 1-1.3-.54l-1.833 1.1a1 1 0 0 1-1.221-.15L4.42 18.562a1 1 0 0 1-.15-1.221l1.1-1.833a7.5 7.5 0 0 1-.54-1.3l-2.073-.519A1 1 0 0 1 2 12.72v-1.438a1 1 0 0 1 .757-.97l2.073-.519q.21-.68.54-1.3L4.27 6.66a1 1 0 0 1 .15-1.221L5.438 4.42a1 1 0 0 1 1.221-.15l1.833 1.1q.62-.33 1.3-.54l.519-2.073A1 1 0 0 1 11.28 2h1.438a1 1 0 0 1 .97.757l.519 2.073q.68.21 1.3.54zM12 14.8a2.8 2.8 0 1 0 0-5.6a2.8 2.8 0 0 0 0 5.6m0 1.2a4 4 0 1 1 0-8a4 4 0 0 1 0 8">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </div>
+</div>
